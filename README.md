@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="GPT-SoVITS 2026 logo" width="96"></p>
 <h1 align="center">GPT-SoVITS 2026</h1>
 <p align="center">Few-shot voice cloning and text-to-speech WebUI: 5 seconds of audio for zero-shot TTS, 1 minute to fine-tune, five languages, v5 model and vocoder</p>
+<p align="center"><b>GPT-SoVITS 2026 v5.20261005 — free download for Windows 10 and Windows 11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -142,6 +143,14 @@ Both are browser captures of the GPT-SoVITS WebUI on the public demo space huggi
 api_v2.py serves the loaded models over HTTP and is the file behind the streaming feature added in October 2026; the repository ships test_api_v2_streaming.py and test_official_streaming.py as examples. For Docker, switch to the project root, run docker compose run --service-ports GPT-SoVITS-CU126, and raise shm_size to 16g on Windows Docker Desktop. The -Lite services omit the ASR and UVR5 models, which then download on demand.
 
 </details>
+
+<details>
+<summary>Where can I download GPT-SoVITS 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the GPT-SoVITS 2026 v5.20261005 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: gpt sovits 2026 free download, gpt sovits 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 

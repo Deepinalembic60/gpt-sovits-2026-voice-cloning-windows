@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gpt-sovits-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_gpt-sovits-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 GPT-SoVITS is an open-source voice cloning and text-to-speech WebUI. The repository is github.com/bilibili/GPT-SoVITS: 65 612 stars, 6 952 forks, 290 watchers and 931 open issues on 29 December 2026, created on 14 January 2024, last pushed on 11 November 2026, released under the MIT License, copyright 2024 RVC-Boss. Badges and wiki links inside the README still use the older RVC-Boss/GPT-SoVITS path, and a separate 379-star repository now sits there, created on 23 November 2026; code, tags and issues live at the bilibili path.
@@ -27,7 +27,7 @@ The 2026 line is v5. Commit 20261031 on 31 October 2026 synced the v5 code into 
 ![GPT-SoVITS WebUI inference settings: Inference text language set to Chinese with the Less and Multilingual toggle, How to slice the sentence set to once every 4 sentences, speech rate 1, pause and sentence duration controls, GPT sampling parameters top_k 15, top_p 1 and temperature 1, an Inference Result field and the Start inference button](screenshots/gpt-sovits-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gpt-sovits-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_gpt-sovits-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -157,7 +157,7 @@ Use the download button on this page — it opens the GPT-SoVITS 2026 v5.2026100
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gpt-sovits-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_gpt-sovits-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
